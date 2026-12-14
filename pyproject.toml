@@ -1,0 +1,31 @@
+[project]
+name = "day18lab"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "DHATHRI CHUNDI", email = "dhathrichundi2006@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.168.0",
+    "google-genai>=3.9.0",
+    "langfuse>=5.3.0",
+    "psycopg2-binary>=2.9.13",
+    "sqlalchemy>=2.1.10",
+    "uvicorn>=0.56.0",
+]
+
+[project.scripts]
+day18lab = "day18lab:main"
+
+[build-system]
+requires = ["uv_build>=0.13.9,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "httpx>=0.29.0",
+    "pytest>=9.2.0",
+    "ruff>=0.17.7",
+]
